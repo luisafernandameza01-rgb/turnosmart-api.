@@ -1,0 +1,4 @@
+com\turnosmart\turnosmartapi\model\Usuario.class
+com\turnosmart\turnosmartapi\controller\UsuarioController.class
+com\turnosmart\turnosmartapi\repository\UsuarioRepository.class
+com\turnosmart\turnosmartapi\TurnosmartApiApplication.class
